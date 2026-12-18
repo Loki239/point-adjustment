@@ -1,0 +1,3 @@
+*.pdf binary
+data/*.csv -text whitespace=cr-at-eol
+data/*-LICENSE.txt -text whitespace=-blank-at-eof

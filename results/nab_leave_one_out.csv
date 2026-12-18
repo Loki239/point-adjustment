@@ -1,0 +1,8 @@
+,100,0,10
+Офис,Z-score,Случайный,Isolation Forest
+CPU,Z-score,Случайный,Z-score
+EC2,Z-score,Случайный,Z-score
+Станок,Isolation Forest,Случайный,Isolation Forest
+Такси,Z-score,Случайный,Isolation Forest
+Удержание,Z-score,Случайный,Isolation Forest
+Интервал,Z-score,Случайный,Isolation Forest
